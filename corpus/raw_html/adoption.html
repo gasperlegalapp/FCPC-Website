@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang="en"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en-US">
+<!--<![endif]-->
+<head>
+	<!-- Published by OpenCities, 1.38.1.0 -->
+
+    
+        
+    
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="theme-color" content="#FFFFFF"/>
+    <title>Adoption Forms | Franklin County Probate Court, Ohio</title>
+	<meta name="generator" content="OpenCities - https://granicus.com/product/opencities" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Using mobile-web-app-capable for now to enable full-screen experience on supported platforms -->
+    <!-- Note: This tag works mainly on Android Chrome. It does NOT enable full-screen mode on iOS Safari. -->
+    <!-- For iOS, the correct tag is: <meta name="apple-mobile-web-app-capable" content="yes"> -->
+    <!-- TODO: Monitor for updated meta tag standards from Apple or other browser vendors -->
+    <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="description" content="Access adoption forms for step-parent, agency, private, custodian, adult, and foreign re-adoptions." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://probate.franklincountyohio.gov/Forms/Adoption-Forms" />
+    <meta property="og:title" content="Adoption Forms" />
+    <meta property="og:description" content="Access adoption forms for step-parent, agency, private, custodian, adult, and foreign re-adoptions." />
+    <meta property="twitter:card" content="summary" />
+    <meta property="twitter:title" content="Adoption Forms" />
+    <meta property="twitter:description" content="Access adoption forms for step-parent, agency, private, custodian, adult, and foreign re-adoptions." />
+    <link rel="canonical" href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms" />
+
+    
+    <link rel="icon" type="image/png" href="/files/ocfavicon/ProbateCourt/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="/files/ocfavicon/ProbateCourt/favicon.svg" />
+<link rel="shortcut icon" href="/files/ocfavicon/ProbateCourt/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/files/ocfavicon/ProbateCourt/apple-touch-icon.png" />
+<link rel="manifest" href="/files/ocfavicon/ProbateCourt/site.webmanifest" />
+    <script>
+        (function () {
+            if (window.__UNLOAD_LAZY_PATCH__) return;
+            window.__UNLOAD_LAZY_PATCH__ = true;
+
+            var supportsPageHide = ("onpagehide" in window);
+            var mappedType = supportsPageHide ? "pagehide" : "beforeunload";
+            var nativeAdd = window.addEventListener;
+            var nativeRemove = window.removeEventListener;
+            var unloadMap = null;
+            var patched = false;
+
+            function ensurePatched() {
+                if (patched) return;
+                unloadMap = new WeakMap();
+
+                window.addEventListener = function (type, listener, options) {
+                    if (type === "unload") {
+                        var wrapped = function (evt) {
+                            if (supportsPageHide && evt.persisted) return;
+                            listener.call(this, evt);
+                        };
+                        unloadMap.set(listener, wrapped);
+                        return nativeAdd.call(this, mappedType, wrapped, options);
+                    }
+                    return nativeAdd.call(this, type, listener, options);
+                };
+
+                window.removeEventListener = function (type, listener, options) {
+                    if (type === "unload") {
+                        var wrapped = unloadMap.get(listener);
+                        if (wrapped) {
+                            nativeRemove.call(this, mappedType, wrapped, options);
+                            unloadMap.delete(listener);
+                        }
+                        return;
+                    }
+                    return nativeRemove.call(this, type, listener, options);
+                };
+
+                var orig = null;
+                Object.defineProperty(window, "onunload", {
+                    configurable: true, enumerable: true,
+                    get: function () { return orig; },
+                    set: function (h) {
+                        orig = h;
+                        if (typeof h === "function") window.addEventListener("unload", h);
+                    }
+                });
+                patched = true;
+            }
+
+            window.addEventListener = function (type, listener, options) {
+                if (type === "unload") {
+                    ensurePatched();
+                    return window.addEventListener(type, listener, options);
+                }
+                return nativeAdd.call(this, type, listener, options);
+            };
+
+            window.removeEventListener = function (type, listener, options) {
+                if (type === "unload" && !patched) {
+                    return;
+                }
+                return nativeRemove.call(this, type, listener, options);
+            };
+
+            function patchTelerik() {
+                ensurePatched();
+                var ns = window.RadAjaxNamespace;
+                if (!ns || !ns.EventManager || !ns.EventManager.Add || ns.EventManager.__UnloadPatched) return;
+                var origAdd = ns.EventManager.Add;
+                ns.EventManager.Add = function (el, evtName, handler, clientId) {
+                    if (el === window && evtName === "unload") {
+                        return window.addEventListener("unload", handler);
+                    }
+                    return origAdd.call(this, el, evtName, handler, clientId);
+                };
+                ns.EventManager.__UnloadPatched = true;
+            }
+
+            if (window.RadAjaxNamespace)
+                patchTelerik();
+            else (window.requestIdleCallback || function (cb)
+            {
+                setTimeout(cb, 120);
+            })(patchTelerik);
+        })();
+    </script>
+    <!-- Preconnecting to Google Fonts servers -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Defer Roboto font loading to avoid render-blocking -->
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const robotoLink = document.createElement('link');
+            robotoLink.rel = 'stylesheet';
+            robotoLink.href = 'https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap';
+            document.head.appendChild(robotoLink);
+        });
+    </script>
+
+    <style>
+        .gm-style, .gm-style * {
+            font-family: 'Roboto', system-ui, -apple-system, "Segoe UI", Arial, sans-serif !important;
+        }
+    </style>
+
+    <script>
+        document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, "js");
+    </script>
+    
+    
+        
+            <script type="text/javascript">
+                window.__oc_flags_ImprovedBreakpointEventHandling = true;
+            </script>
+            
+        
+    
+    
+    
+        <script type="text/javascript">
+            var __metaQueryBreakpoints = {
+                'sc-size-4': '(max-width: 480px)',
+                'sc-size-3': '(min-width: 480px) and (max-width: 768px)',
+                'sc-size-2': '(min-width: 768px) and (max-width: 992px)',
+                'sc-size-1': '(min-width: 992px)'
+            }
+
+            var __ocSizePoints = [
+                { min: 0, name: 'sc-size-4' },
+                { min: 480, name: 'sc-size-3' },
+                { min: 768, name: 'sc-size-2' },
+                { min: 992, name: 'sc-size-1' }
+            ];
+
+        </script>
+    
+
+    <!-- Framework Section -->
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>window.jQuery || document.write('<script src="/files/templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/jquery-3.7.1.min.js?seamlessts=639311627206231296" ><\/script>')</script>
+
+    <!--Google Maps API Loader – Improved Version to avoid Warning
+    This script loads the Google Maps JavaScript API using a dynamic and async method.
+    It replaces the old static <script> tag to avoid performance warnings from Google.
+
+    Dynamically creates the <script> tag with loading = async for better performance
+    Builds the API URL with required libraries(places, geometry, marker, geocoding)
+    Uses a Promise and callback(google.maps.__ib__) to confirm when the script is ready
+
+    It Avoids Google’s warning about direct script loading
+    Improves page load speed by loading the API asynchronously-->
+
+    
+    <script src="/files/templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/modernizr.custom.710f3bf.js?seamlessts=639311627206231296" defer></script>
+    
+    <!--// End Framework Section -->
+    <!-- OpenCities Section -->
+    <script>
+        var OpenCities = OpenCities || {};
+        OpenCities.Paths = {
+            SiteTemplate: '/files/templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/',
+            ThemePath: '/files/templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/'
+        };
+    </script>
+    <script src='/ocapi/60f8c836-05a9-4f3c-8c17-def7d4df919f/en-US/websitesettings.js'></script>
+    <script src="/files/templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/oc_head.js?applied=20260317113833"></script>
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/oc_grid.css~oc_style.css~oc_wizard_style.css~oc_main.css~oc_forms.css~oc_wizard.css~oc_wizard_menu.css~oc_main_s1.css~oc_wizard_s1.css~oc_wizard_menu_s1.css~oc_grid_s1.css~OcScriptCombine_Minify0?uniqueid=20260317113833" rel="stylesheet" type="text/css">
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/client_style.css~client.css~client_menu.css~client_s1.css~client_menu_s1.css~client_forms.css~OcScriptCombine_Minify0?uniqueid=20260317113833" rel="stylesheet" type="text/css">
+    <script>
+(function (BackgroundSettings, $, undefined) {
+    BackgroundSettings.initialise = function () {
+        this.Application = {"CSSSelector":".background-container","EnableFade":false,"MediaType":"image"};
+    };
+} (OpenCities.BackgroundSettings = OpenCities.BackgroundSettings || {}, jQuery));
+OpenCities.BackgroundSettings.initialise();
+</script>
+    
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/oc_print.css~client_print.css~OcScriptCombine_Minify0?uniqueid=20260317113833" rel="stylesheet" type="text/css" media="print">
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<script src="/files/oc-templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/external_plugins.js~oc_form_helper.js~oc_main.js~plugins.js~oc_main_init.js~OcScriptCombine_Minify0?uniqueid=20260317113833" defer="true"></script>
+    <script async src="https://docaccess.com/docbox.js"></script>
+    
+
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="DYTCK-JM9C8-ED4EP-C3GGK-Z575H",function(){function e(){if(!r){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.appendChild(e),r=!0}}function t(e){r=!0;var n,t,a,i,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",i=(a.frameElement||a).style,i.width=0,i.height=0,i.border=0,i.display="none",o.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void 0;",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=14,window.BOOMR.url=n+"DYTCK-JM9C8-ED4EP-C3GGK-Z575H";var i=document.currentScript||document.getElementsByTagName("script")[0],o=i.parentNode,r=!1,d=document.createElement("link");if(d.relList&&"function"==typeof d.relList.supports&&d.relList.supports("preload")&&"as"in d)window.BOOMR.snippetMethod="p",d.href=window.BOOMR.url,d.rel="preload",d.as="script",d.addEventListener("load",e),d.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!r)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.appendChild(d);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="cr63q3ax2qdgm2yn6bsq-f-3d0f389c7-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,o={"ak.v":"41","ak.cp":"1995795","ak.ai":parseInt("1075935",10),"ak.ol":"0","ak.cr":3,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"5f71330f","ak.r":51172,"ak.a2":n,"ak.m":"dscb","ak.n":"essl","ak.cport":13506,"ak.gh":"23.212.7.134","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1796075621","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==WwyGJYzjHTlKBOGTr5wYwtyZSDMgbNkWCCDn69B0BYe5VF9xG7ss5yw5I6Fyzlib7dNBDJiwqwf8rw6D6BdIWLyjAN5MSQHJGhSbsnGBUigr67TZ+LHu+TrStlOdS8HtECU9l7PCxSmiObeM/gKkFmHmvCpKzZn4rk1m5TCs02ssMpGVEgtm2YCXxlqM+P7UG9/IB0valf5ysjL/XeyywHuBjWQ5Dq+4YtfjRU4Uhb3OeeLAHiyRYCPMhxOXCh0bFPTAyQiDRJ2azQMEHQGBE/026gPDiPbg1JD70XY/ZhE/1w/zWbSxyOkiE1QoCbyENq+HELHSv34w+vj4/17b4wpWryBcruiJvJvrNC0xQ/49RCl38WHje/XeKaTFrN8GLViXe7XneKDNMDXI9gJSxbgKLxqobF7iH/hZvnzoBdw=","ak.pv":"376","ak.dpoabenc":"","ak.tf":i};if(""!==t)o["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))o["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(o)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:o,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body class="body layout-modern  site-search-always-visble  content-type-oc-general content-template-oc-full-width-without-image group-template-oc-full-width-with-default-header page-name-adoption-forms page-sequence-1 page-depth-2 page-section-4 website-type-primary device-desktop " id="body-top">
+    <div id="skip-to-content-container">
+        <a href="#main-content" class="visuallyhidden focusable" id="skip-to-content-link">Skip to main content</a>
+    </div>
+    <script>
+        // OCNOW-11988 (Cursor): Proactively focus skip link when returning from browser chrome.
+        // Must run inline (not deferred oc_main.js) so focus is intercepted before NVDA speaks footer.
+        (function () {
+            var awaitingReentry = false;
+            var inertSupported = 'inert' in HTMLElement.prototype;
+
+            function isExplicitlyOutsideDocument(node) {
+                return node != null && !document.documentElement.contains(node);
+            }
+
+            function getSkipContainer() {
+                return document.getElementById('skip-to-content-container');
+            }
+
+            function getSkipLink() {
+                return document.getElementById('skip-to-content-link');
+            }
+
+            function applyGuard() {
+                awaitingReentry = true;
+                if (!inertSupported) {
+                    return;
+                }
+                var skipContainer = getSkipContainer();
+                var children = document.body.children;
+                for (var i = 0; i < children.length; i++) {
+                    if (children[i] !== skipContainer) {
+                        children[i].setAttribute('inert', '');
+                    }
+                }
+            }
+
+            function clearGuard() {
+                awaitingReentry = false;
+                if (!inertSupported) {
+                    return;
+                }
+                var children = document.body.children;
+                for (var i = 0; i < children.length; i++) {
+                    children[i].removeAttribute('inert');
+                }
+            }
+
+            function isSkipLinkElement(target) {
+                if (!target) {
+                    return false;
+                }
+                var skipContainer = getSkipContainer();
+                return target.id === 'skip-to-content-link' ||
+                    (skipContainer && skipContainer.contains(target));
+            }
+
+            function focusSkipLink() {
+                var skipLink = getSkipLink();
+                if (!skipLink) {
+                    return;
+                }
+                if (window.scrollY > 0) {
+                    window.scrollTo(0, 0);
+                }
+                skipLink.focus({ preventScroll: true });
+            }
+
+            function scheduleGuardIfDocumentLostFocus() {
+                window.setTimeout(function () {
+                    if (!document.hasFocus()) {
+                        applyGuard();
+                    }
+                }, 0);
+            }
+
+            document.addEventListener('focusout', function (e) {
+                if (isExplicitlyOutsideDocument(e.relatedTarget)) {
+                    applyGuard();
+                }
+            }, true);
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Tab') {
+                    scheduleGuardIfDocumentLostFocus();
+                } else if (e.key === 'F6' || (e.key === 'l' && e.ctrlKey)) {
+                    scheduleGuardIfDocumentLostFocus();
+                }
+            }, true);
+
+            window.addEventListener('focus', function () {
+                if (!awaitingReentry) {
+                    return;
+                }
+                applyGuard();
+                focusSkipLink();
+            }, true);
+
+            document.addEventListener('focusin', function (e) {
+                var reentryFromChrome = awaitingReentry || isExplicitlyOutsideDocument(e.relatedTarget);
+                if (!reentryFromChrome) {
+                    return;
+                }
+                if (isSkipLinkElement(e.target)) {
+                    clearGuard();
+                    return;
+                }
+                applyGuard();
+                focusSkipLink();
+                clearGuard();
+            }, true);
+        })();
+    </script>
+    <form name="mainForm" method="post" action="/Forms/Adoption-Forms" id="mainForm">
+<input type="hidden" name="ctl04_seamless_script_manager_TSM" id="ctl04_seamless_script_manager_TSM" value="" />
+<input type="hidden" name="__SEAMLESSVIEWSTATE" id="__SEAMLESSVIEWSTATE" value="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" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="" />
+
+
+<script src="/Telerik.Web.UI.WebResource.axd?_TSM_HiddenField_=ctl04_seamless_script_manager_TSM&amp;compress=1&amp;_TSM_CombinedScripts_=%3b%3bSystem.Web.Extensions%2c+Version%3d4.0.0.0%2c+Culture%3dneutral%2c+PublicKeyToken%3d31bf3856ad364e35%3aen-US%3add3ac3d5-1e29-4112-8fed-529caffa8f24%3aea597d4b%3bOpenCities.CustomControls%3aen-US%3af97714c8-19f6-43a7-aa7b-897791a075ff%3a8e1d32bf" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=aR3HkSWfqBgdpbeizQT4l4zutKfjED9cdqBEksXAehj3o76rqWXXNZphyjto5Rx2m2hX_UOTFYRgss0y-V7fuF57ZgJJBncBEshCXqtjRvNnF6reG8G_q8HZIN9-S076CxQnqMbvFmOUB6O7Obb0ZPIWjNpx05v7tNux1-MZ7RlvA69aLIOKjogsa_56JojupztYV09J7eHMTA0olF1-naytudS2JT5up33oyfHh3m7ftt7yA0FuJp1OIhy6V6g7CD2MYVSI1VXUHhYmv3G9vMZBeUXwPDAd3jYOSuD_XmgKc09AkTnoQKch1Jts21XRpKh1_wW3y2BNa7oCxp_8wf-TgKAy0LE_Bm4uPaarNrKQveSD-1nauAADpZsqvujwgk0AGvuoy1_BQo0kZeLjw-GUQ_U8IHnjD2t1P9HRCsK9Wo6AjzA11fZuV0_xs6qV0" type="text/javascript"></script>
+    
+<script type="text/javascript">
+    try{
+        function SeamlessEndRequestHandler(sender, args) {
+            try {
+                var dataItems = args.get_dataItems();
+                if(dataItems.ctl04_seamless_script_manager)
+                    document.getElementById('__SEAMLESSVIEWSTATE').value = dataItems.ctl04_seamless_script_manager;
+            }
+            catch (e) { }
+        }
+
+        Sys.WebForms.PageRequestManager.getInstance().add_endRequest(SeamlessEndRequestHandler);
+    }
+    catch (e) { }
+</script>
+
+    <div class="unsupported-browser-warning js-element"></div>
+    
+    <div hidden>
+        <span id="new-window-0">opens in new tab or window </span>
+    </div>
+    <div class="overlay-container"></div>
+    
+    <div role="region" aria-label="Site announcements" class="emergency-container emergency-container-position-1"><div id="PublicEmergencyAnnouncementList" data-cookiekeydismisseditems="OC_EA_EmergencyAnnouncementList_Dismissed" data-querykeydismisseditem="OC_EA_EmergencyAnnouncementList_Dismiss">
+   <div class="oc-emergency-announcement-container">
+  <div class="oc-emergency-undismissed max-severity-20 results-1">
+    <div class="side-box message-box emergency-message-box oc-emergency-severity-20 " >
+   <h3 class="side-box-title">Probate Court closure for staff meeting</h3>
+   <div class="side-box-content">
+      <p >The Probate Court will be closed for a staff meeting on Tuesday, December 8, 2026 from 9:00am-10:30am.</p>
+      
+      
+   </div>
+   <button type="button" class="emergency-announcement-item-dismiss" aria-label="Close this announcement" data-cvid="3e48775e-09cf-4720-ad5a-39d2a2ff5118"></button>
+</div>
+        
+  </div><div class="oc-emergency-dismissed results-0"></div></div></div></div>
+    <div class="background-container">
+        <div class="page-container">
+            <!-- OC Layout Element GROUP TEMPLATE -->
+            <!--groupTemplateStart--><header>
+            <div class="toolbar-outer-container">
+  <div class="toolbar-inner-container clearfix">
+    <div class="toolbar-item toolbar-quicklinks toolbar-display-dropdown">
+	<button type="button" aria-controls="toolbar-quicklinks-drop-down" aria-expanded="false" class="toolbar-button toolbar-button-quicklinks js-element"><span>Quick Links</span><i aria-hidden="true"></i></button>	
+	<div id="toolbar-quicklinks-drop-down" class="toolbar-drop-down toolbar-quicklinks-drop-down clearfix">
+		<ul>
+		  <li><a href="https://probate.franklincountyohio.gov/Home/Contact" class="oc-icon-b oc-i--none link-type-internal"><span>Contact</span></a></li>
+		</ul>
+	</div>
+</div><div class="toolbar-item toolbar-language notranslate toolbar-display-dropdown"><div class="no-js-element">
+		  <ul>
+		    <li id="toolbar-language-option-en-us-noscript"><a href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=en-US" class="lang-item lang-en-us" data-translate-to="en-us" lang="en-US">English (United States)<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-ar-noscript"><a href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=ar" class="lang-item lang-ar" data-translate-to="ar" lang="en">Arabic<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-zh-cn-noscript"><a href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=zh-CN" class="lang-item lang-zh-cn" data-translate-to="zh-cn" lang="en">Chinese (Simplified)<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-fr-noscript"><a href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=fr" class="lang-item lang-fr" data-translate-to="fr" lang="en">French<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-ht-noscript"><a href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=ht" class="lang-item lang-ht" data-translate-to="ht" lang="en">Haitian Creole<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-hi-noscript"><a href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=hi" class="lang-item lang-hi" data-translate-to="hi" lang="en">Hindi<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-ko-noscript"><a href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=ko" class="lang-item lang-ko" data-translate-to="ko" lang="en">Korean<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-ne-noscript"><a href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=ne" class="lang-item lang-ne" data-translate-to="ne" lang="en">Nepali<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-ru-noscript"><a href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=ru" class="lang-item lang-ru" data-translate-to="ru" lang="en">Russian<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-so-noscript"><a href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=so" class="lang-item lang-so" data-translate-to="so" lang="en">Somali<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-es-noscript"><a href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=es" class="lang-item lang-es" data-translate-to="es" lang="en">Spanish<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-uk-noscript"><a href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=uk" class="lang-item lang-uk" data-translate-to="uk" lang="en">Ukrainian<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-vi-noscript"><a href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=vi" class="lang-item lang-vi" data-translate-to="vi" lang="en">Vietnamese<span class="visuallyhidden"> Select this as your preferred language</span></a></li>
+          </ul>
+		</div>
+	<button type="button" role="combobox" aria-controls="toolbar-language-drop-down" aria-expanded="false" aria-haspopup="listbox" aria-autocomplete="none" aria-labelledby="toolbar-language-label" class="toolbar-button toolbar-button-language js-element">  
+        <span class="toolbar-language-globe-icon" aria-hidden="true"></span>
+        <span id="toolbar-language-label" class="current-language">
+            Select a language to translate to
+		</span>
+		<i aria-hidden="true"></i>
+	</button>
+	<div id="toolbar-language-drop-down" role="listbox" aria-label="Available languages" class="toolbar-drop-down toolbar-language-drop-down js-element clearfix">
+		<ul role="group">
+		    <li role="presentation"><a id="toolbar-language-option-en-us" role="option" aria-selected="true" href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=en-US" class="lang-item lang-en-us" data-translate-to="en-us" lang="en-US">English (United States)<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-ar" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=ar" class="lang-item lang-ar" data-translate-to="ar" lang="en">Arabic<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-zh-cn" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=zh-CN" class="lang-item lang-zh-cn" data-translate-to="zh-cn" lang="en">Chinese (Simplified)<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-fr" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=fr" class="lang-item lang-fr" data-translate-to="fr" lang="en">French<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-ht" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=ht" class="lang-item lang-ht" data-translate-to="ht" lang="en">Haitian Creole<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-hi" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=hi" class="lang-item lang-hi" data-translate-to="hi" lang="en">Hindi<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-ko" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=ko" class="lang-item lang-ko" data-translate-to="ko" lang="en">Korean<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-ne" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=ne" class="lang-item lang-ne" data-translate-to="ne" lang="en">Nepali<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-ru" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=ru" class="lang-item lang-ru" data-translate-to="ru" lang="en">Russian<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-so" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=so" class="lang-item lang-so" data-translate-to="so" lang="en">Somali<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-es" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=es" class="lang-item lang-es" data-translate-to="es" lang="en">Spanish<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-uk" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=uk" class="lang-item lang-uk" data-translate-to="uk" lang="en">Ukrainian<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-vi" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms?oc_lang=vi" class="lang-item lang-vi" data-translate-to="vi" lang="en">Vietnamese<span class="visuallyhidden"> Select this as your preferred language</span></a></li>
+        </ul>
+	</div></div>
+  </div>
+</div>
+            <div class="header-outer-container">
+    <div class="header-container header-layout-4  clearfix">
+			<div class="header-site-logo">
+				<a href="https://probate.franklincountyohio.gov/Home" lang="en-US" aria-label="Franklin County Court of Common Pleas, Probate Division, Ohio - Home - Logo">
+				</a>
+			</div>
+      
+		    <div class="mobile-search-btn js-element">
+		        <button><i aria-hidden="true"></i><span class="mobile-search-btn-text"><span class="visuallyhidden">Open </span>Search</span></button>
+		    </div>
+		    <div class="header-website-settings">
+                <button id="btn-mob-nav" type="button" aria-expanded="false" aria-controls="nav">
+                    <i aria-hidden="true"></i><span class="side-menu-btn-text">Menu</span>
+                </button>
+        	</div>
+          <div class="navigation-outer-container">
+	<div id="nav" role="navigation" class="navigation-container  navigation-container-option-8" data-menu-type="horizontal" aria-label="primary">
+        <div class="grid">
+            <div class="col-xs-12">              
+                <ul class="sf-menu mega-menu" id="sc-main-menu"><li class="nav-section-quarters-1   first-item nav-item-seq-1">
+<a href="https://probate.franklincountyohio.gov/About" class="nav-level-1 nav-has-children"  target="">
+	<i class="item-icon" aria-hidden="true"></i><span class="item-text">About</span>
+</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-1" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-1" class="second-level-container ch-13">
+
+          
+            <li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Judge-Mackey" class=""  target="">Judge Mackey</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Court-Information" class="nav-has-children"  target="">Court Information</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-2" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-2" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Costs"  target="">Court Costs</a></li><li  class="third-level-item  "><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Hours"  target="">Court Hours</a></li><li  class="third-level-item  "><a href="https://probate.franklincountyohio.gov/About/Court-Information/Courthouse-Directions"  target="">Courthouse Directions</a></li><li  class="third-level-item  "><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets"  target="">Court Pamphlets</a></li><li  class="third-level-item  "><a href="https://probate.franklincountyohio.gov/About/Court-Information/Mission-Statement"  target="">Mission Statement</a></li></ul></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Community-Resources" class=""  target="">Community Resources</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Disclaimer-and-Privacy" class=""  target="">Disclaimer And Privacy Statement</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/e-Filing" class=""  target="">e-Filing</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/e-Hearing-Locator" class=""  target="">e-Hearing Locator</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/e-Meeting-Locator" class=""  target="">e-Meeting Locator</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Employment-Opportunities" class=""  target="">Employment Opportunities</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Interpretation-Services" class=""  target="">Interpretation Services</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Media-Access" class=""  target="">Media Access</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Ohio-Probate-Courts" class=""  target="">Ohio Probate Courts</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Related-Links" class=""  target="">Related Links</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Small-Estate-Resource-Center" class=""  target="">Small Estate Resource Center</a></li></ul></li>
+          
+            <li class="nav-section-quarters-1   nav-item-seq-2">
+<a href="https://probate.franklincountyohio.gov/Departments" class="nav-level-1 nav-has-children"  target="">Departments</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-2" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-2" class="second-level-container ch-13">
+
+          
+            <li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Adoption" class=""  target="">Adoption</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Birth-Correction-Delayed-Birth-Registration" class=""  target="">Birth Correction / Delayed Birth Registration</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Certified-Records" class=""  target="">Certified Records</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Civil-Litigation" class=""  target="">Civil Litigation</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Custodial-Accounts" class=""  target="">Custodial Accounts</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Estates-Large" class=""  target="">Estates (Large)</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Estates-Small" class=""  target="">Estates (Small)</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Guardianship" class=""  target="">Guardianship</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Marriage" class=""  target="">Marriage</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Mediation" class=""  target="">Mediation</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Name-Change" class=""  target="">Name Change</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Involuntary-Civil-Commitments" class=""  target="">Involuntary Civil Commitments</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Unclaimed-Funds" class=""  target="">Unclaimed Funds</a></li></ul></li>
+          
+            <li class="nav-section-quarters-2 nav-active-path  nav-item-seq-3">
+<a href="https://probate.franklincountyohio.gov/Forms" class="nav-level-1 nav-has-children"  target="">Forms</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-3" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-3" class="second-level-container ch-18">
+
+          
+            <li class="second-level-item nav-active-path nav-active-page"><a href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms" class=""  target="">Adoption Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Advance-Directives-Forms" class=""  target="">Advance Directives Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Birth-Records-Forms" class=""  target="">Birth Records Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Civil-Forms" class=""  target="">Civil Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Custodial-Account-Forms" class=""  target="">Custodial Account Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Disinterment-Forms" class=""  target="">Disinterment Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Guardianship-Forms" class=""  target="">Guardianships Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Large-Estate-Forms" class=""  target="">Large Estate Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Marriage-Forms" class=""  target="">Marriage Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Minors-Settlement-Forms" class=""  target="">Minor's Settlement Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Miscellaneous-Forms" class=""  target="">Miscellaneous Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Name-Change-Forms" class=""  target="">Name Change Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Involuntary-Civil-Commitment-Forms" class=""  target="">Involuntary Civil Commitment Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Small-Estate-Forms" class=""  target="">Small Estate Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Successor-Custodian-Forms" class=""  target="">Successor Custodian Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Trust-Forms" class=""  target="">Trust Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Unclaimed-Funds-Forms" class=""  target="">Unclaimed Funds Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Wrongful-Death-Trust-Declaration-Forms" class=""  target="">Wrongful Death Trust Declaration Forms</a></li></ul></li>
+          
+            <li class="nav-section-quarters-2   nav-item-seq-4">
+<a href="https://probate.franklincountyohio.gov/Local-Rules-Administrative-Orders" class="nav-level-1 "  target="">Local Rules & Administrative Orders</a>
+</li>
+          
+            <li class="nav-section-quarters-3   nav-item-seq-5">
+<a href="https://probate.franklincountyohio.gov/Record-Search" class="nav-level-1 nav-has-children"  target="">Record Search</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-5" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-5" class="second-level-container ch-2">
+
+          
+            <li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Record-Search/General-Case-Search" class=""  target="">General Case Search</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Record-Search/Marriage-License-Search" class=""  target="">Marriage License Search</a></li></ul></li>
+          
+            </ul>
+            </div>
+        </div>
+    </div>
+</div>
+			
+			<div class="header-search-control-container" id="header-search">
+				<div class="search-inner-container">
+					<div class="sc-search-panel">
+	<label for="ctl08_txtSearch" id="ctl08_lblSearch" class="sc-search-label">Search</label><input name="ctl08$txtSearch" type="text" id="ctl08_txtSearch" class="sc-search-text" placeholder="What are you looking for?" /><input type="submit" name="ctl08$btnSearch" value="Search" id="ctl08_btnSearch" class="sc-search-button" />
+</div>
+					<div role="status" id="predictiveResults"></div>
+				</div>
+			</div>
+    </div>
+</div>
+
+            
+            </header>
+            <div class="content-outer-container">
+                <div id="main" role="main" class="main-outer-container clearfix">
+                        
+                        <div class="content-main-container">
+                            <div class="grid">
+					            <div class="col-xs-12">
+						            <nav id="breadcrumbs-container" aria-label="You Are Here :">
+							            <span role="list">
+<span role="listitem">
+	<a href="https://probate.franklincountyohio.gov/Home"  lang="en-US">Home</a>
+	<span class="nav-separator" aria-hidden="true" role="presentation">/</span>
+</span>
+          <span role="listitem"><a href="https://probate.franklincountyohio.gov/Forms" >Forms</a><span class='nav-separator' aria-hidden="true" role="presentation">/</span></span><span class="current-page" role="listitem" aria-current="page" >Adoption Forms</span></span>
+						            </nav>
+					            </div>
+                      
+					            <div class="col-xs-12">
+						            <div class="main-inner-container">
+							            <div id="main-content" class="main-container clearfix">
+							              
+                            <!-- OC Layout Element Conent Template -->
+							              <!--normalTemplateStart--><div class="grid">
+    <div class="col-xs-12">
+        <h1 class='oc-page-title '>Adoption Forms</h1>
+        
+      
+        <h2>Step Parent</h2>
+<p><strong>Forms required at case initiation</strong></p>
+<table id="step-parent-forms-1" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="step-parent-forms-1_heading_0" style="width: 30%;">Form Number</th>
+<th id="step-parent-forms-1_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="step-parent-forms-1_heading_0">ePC-A-18.0</td>
+<td headers="step-parent-forms-1_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/petition-for-adoption-of-minor.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Petition for Adoption of Minor<span class="file-info">(PDF,&nbsp;268KB)</span></a></td>
+</tr>
+<tr>
+<td headers="step-parent-forms-1_heading_0">PC-1.E</td>
+<td headers="step-parent-forms-1_heading_1"><a href="/files/assets/probatecourt/v/2/documents/forms/miscellaneous/entry-setting-hearing.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Entry Setting Hearing<span class="file-info">(PDF,&nbsp;162KB)</span></a></td>
+</tr>
+<tr>
+<td headers="step-parent-forms-1_heading_0">ePC-A-18.2</td>
+<td headers="step-parent-forms-1_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/proposed-notice-of-hearing-on-petition-for-adoption.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Notice of Hearing on Petition for Adoption<span class="file-info">(PDF,&nbsp;191KB)</span></a></td>
+</tr>
+<tr>
+<td headers="step-parent-forms-1_heading_0">ePC-A-18.SA</td>
+<td headers="step-parent-forms-1_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/supplement-to-adoption-petition_pre-placement-application.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Supplement to Adoption Petition/Pre-Placement Application<span class="file-info">(PDF,&nbsp;221KB)</span></a></td>
+</tr>
+<tr>
+<td headers="step-parent-forms-1_heading_0">HEA 2757</td>
+<td headers="step-parent-forms-1_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/ohio-department-of-health_vital-statistics.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Ohio Department of Health/Vital Statistics<span class="file-info">(PDF,&nbsp;778KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Forms required for this case subtype on or after case initiation</strong></p>
+<table id="step-parent-forms-2" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="step-parent-forms-2_heading_0" style="width: 30%;">Form Number</th>
+<th id="step-parent-forms-2_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="step-parent-forms-2_heading_0">ePC-A-18.3</td>
+<td headers="step-parent-forms-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/consent-to-adoption.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Consent to Adoption<span class="file-info">(PDF,&nbsp;239KB)</span></a></td>
+</tr>
+<tr>
+<td headers="step-parent-forms-2_heading_0">ePC-A-18.P3</td>
+<td headers="step-parent-forms-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/custody-affadavit.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Custody Affidavit<span class="file-info">(PDF,&nbsp;237KB)</span></a></td>
+</tr>
+<tr>
+<td headers="step-parent-forms-2_heading_0">ePC-A-18.9A</td>
+<td headers="step-parent-forms-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/petitioner-s-account.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Petitioner's Account<span class="file-info">(PDF,&nbsp;159KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Forms that must be submitted separately</strong></p>
+<table id="step-parent-forms-3" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="step-parent-forms-3_heading_0" style="width: 30%;">Form Number</th>
+<th id="step-parent-forms-3_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="step-parent-forms-3_heading_0">ePC-A-18.8</td>
+<td headers="step-parent-forms-3_heading_1"><a href="/files/assets/probatecourt/v/5/documents/forms/adoption/proposed-adoption-certificate-for-parents.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Adoption Certificate for Parents<span class="file-info">(PDF,&nbsp;114KB)</span></a></td>
+</tr>
+<tr>
+<td headers="step-parent-forms-3_heading_0">PC-A-18.7</td>
+<td headers="step-parent-forms-3_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/proposed-final-decree-of-adoption-wio.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Final Decree of Adoption (Without Interlocutory Order)<span class="file-info">(PDF,&nbsp;137KB)</span></a></td>
+</tr>
+<tr>
+<td headers="step-parent-forms-3_heading_0">ePC-A-19.4</td>
+<td headers="step-parent-forms-3_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/notice-to-the-child-support-enforcement-agency.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Notice to the Child Support Enforcement Agency<span class="file-info">(PDF,&nbsp;238KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>The below forms are not e-Filed. Please bring with you to the hearing</strong></p>
+<table id="step-parent-forms-4" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="step-parent-forms-4_heading_0" style="width: 30%;">Form Number</th>
+<th id="step-parent-forms-4_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="step-parent-forms-4_heading_0">PC-A-18.3A</td>
+<td headers="step-parent-forms-4_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/consent-of-minor-to-adoption.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Consent of Minor to Adoption<span class="file-info">(PDF,&nbsp;116KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<h2>Private Agency/Public Agency</h2>
+<p><strong>Forms required at case initiation</strong></p>
+<table id="private-agency-public-agency" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="private-agency-public-agency_heading_0" style="width: 30%;">Form Number</th>
+<th id="private-agency-public-agency_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="private-agency-public-agency_heading_0">ePC-A-18.0</td>
+<td headers="private-agency-public-agency_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/petition-for-adoption-of-minor.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Petition for Adoption of Minor<span class="file-info">(PDF,&nbsp;268KB)</span></a></td>
+</tr>
+<tr>
+<td headers="private-agency-public-agency_heading_0">PC-1.E</td>
+<td headers="private-agency-public-agency_heading_1"><a href="/files/assets/probatecourt/v/2/documents/forms/miscellaneous/entry-setting-hearing.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Entry Setting Hearing<span class="file-info">(PDF,&nbsp;162KB)</span></a></td>
+</tr>
+<tr>
+<td headers="private-agency-public-agency_heading_0">ePC-A-18.2</td>
+<td headers="private-agency-public-agency_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/proposed-notice-of-hearing-on-petition-for-adoption.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Notice of Hearing on Petition for Adoption<span class="file-info">(PDF,&nbsp;191KB)</span></a></td>
+</tr>
+<tr>
+<td headers="private-agency-public-agency_heading_0">ePC-A-18.9A</td>
+<td headers="private-agency-public-agency_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/petitioner-s-account.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Petitioner's Account<span class="file-info">(PDF,&nbsp;159KB)</span></a></td>
+</tr>
+<tr>
+<td headers="private-agency-public-agency_heading_0">ePC-A-18.SA</td>
+<td headers="private-agency-public-agency_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/supplement-to-adoption-petition_pre-placement-application.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Supplement to Adoption Petition/Pre-Placement Application<span class="file-info">(PDF,&nbsp;221KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Forms required for this case subtype on or after case initiation</strong></p>
+<table id="private-agency-public-agency-2" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="private-agency-public-agency-2_heading_0" style="width: 30%;">Form Number</th>
+<th id="private-agency-public-agency-2_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="private-agency-public-agency-2_heading_0">HEA 2757</td>
+<td headers="private-agency-public-agency-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/ohio-department-of-health_vital-statistics.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Ohio Department of Health/Vital Statistics<span class="file-info">(PDF,&nbsp;778KB)</span></a></td>
+</tr>
+<tr>
+<td headers="private-agency-public-agency-2_heading_0">ePC-A-18.P3</td>
+<td headers="private-agency-public-agency-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/custody-affadavit.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Custody Affidavit<span class="file-info">(PDF,&nbsp;237KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Forms that must be submitted separately</strong></p>
+<table id="private-agency-public-agency-3" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="private-agency-public-agency-3_heading_0" style="width: 30%;">Form Number</th>
+<th id="private-agency-public-agency-3_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="private-agency-public-agency-3_heading_0">ePC-A-18.8</td>
+<td headers="private-agency-public-agency-3_heading_1"><a href="/files/assets/probatecourt/v/5/documents/forms/adoption/proposed-adoption-certificate-for-parents.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Adoption Certificate for Parents<span class="file-info">(PDF,&nbsp;114KB)</span></a></td>
+</tr>
+<tr>
+<td headers="private-agency-public-agency-3_heading_0">PC-A-18.7</td>
+<td headers="private-agency-public-agency-3_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/proposed-final-decree-of-adoption-wio.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Final Decree of Adoption (Without Interlocutory Order)<span class="file-info">(PDF,&nbsp;137KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<h2>Recognition of Foreign Decree</h2>
+<p><em>Please upload all foreign adoption documents and child's citizenship or visa record</em></p>
+<p><strong>Forms required at case initiation</strong></p>
+<table id="foreign-adoption-forms-1" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="foreign-adoption-forms-1_heading_0" style="width: 30%;">Form Number</th>
+<th id="foreign-adoption-forms-1_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="foreign-adoption-forms-1_heading_0">PC-A-19.2</td>
+<td headers="foreign-adoption-forms-1_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/petition-of-foreign-adoption.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Petition of Foreign Adoption<span class="file-info">(PDF,&nbsp;263KB)</span></a></td>
+</tr>
+<tr>
+<td headers="foreign-adoption-forms-1_heading_0">PC-1.E</td>
+<td headers="foreign-adoption-forms-1_heading_1"><a href="/files/assets/probatecourt/v/2/documents/forms/miscellaneous/entry-setting-hearing.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Entry Setting Hearing<span class="file-info">(PDF,&nbsp;162KB)</span></a></td>
+</tr>
+<tr>
+<td headers="foreign-adoption-forms-1_heading_0">ePC-A-18.9A</td>
+<td headers="foreign-adoption-forms-1_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/petitioner-s-account.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Petitioner's Account<span class="file-info">(PDF,&nbsp;159KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Forms required for this case subtype on or after case initiation</strong></p>
+<table id="foreign-adoption-forms-2" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="foreign-adoption-forms-2_heading_0" style="width: 30%;">Form Number</th>
+<th id="foreign-adoption-forms-2_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="foreign-adoption-forms-2_heading_0">HEA 2757</td>
+<td headers="foreign-adoption-forms-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/ohio-department-of-health_vital-statistics.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Ohio Department of Health/Vital Statistics<span class="file-info">(PDF,&nbsp;778KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Forms that must be submitted separately</strong></p>
+<table id="foreign-adoption-forms-3" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="foreign-adoption-forms-3_heading_0" style="width: 30%;">Form Number</th>
+<th id="foreign-adoption-forms-3_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="foreign-adoption-forms-3_heading_0">ePC-A-19.3</td>
+<td headers="foreign-adoption-forms-3_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/proposed-order-for-ohio-birth-record-for-foreign-born-child.pdf" target="_self" title="Proposed-Order-for-Ohio-Birth-Record-for-Foreign-Born-Child.pdf" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Order for Ohio Birth Record of Foreign Born Child<span class="file-info">(PDF,&nbsp;116KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<h2>Adult Adoption</h2>
+<p><em>Please upload a copy of the adult's birth certificate</em></p>
+<p><strong>Forms required at case initiation</strong></p>
+<table id="adult-adoption-forms-1" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="adult-adoption-forms-1_heading_0" style="width: 30%;">Form Number</th>
+<th id="adult-adoption-forms-1_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="adult-adoption-forms-1_heading_0">PC-A-19.0</td>
+<td headers="adult-adoption-forms-1_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/petition-for-adoption-of-adult.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Petition for Adoption of Adult<span class="file-info">(PDF,&nbsp;199KB)</span></a></td>
+</tr>
+<tr>
+<td headers="adult-adoption-forms-1_heading_0">PC-1.E</td>
+<td headers="adult-adoption-forms-1_heading_1"><a href="/files/assets/probatecourt/v/2/documents/forms/miscellaneous/entry-setting-hearing.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Entry Setting Hearing<span class="file-info">(PDF,&nbsp;162KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Forms required for this case subtype on or after case initiation</strong></p>
+<table id="adult-adoption-forms-2" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="adult-adoption-forms-2_heading_0" style="width: 30%;">Form Number</th>
+<th id="adult-adoption-forms-2_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="adult-adoption-forms-2_heading_0">ePC-A-18.3</td>
+<td headers="adult-adoption-forms-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/consent-to-adoption.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Consent to Adoption<span class="file-info">(PDF,&nbsp;239KB)</span></a></td>
+</tr>
+<tr>
+<td headers="adult-adoption-forms-2_heading_0">ePC-A-18.9A</td>
+<td headers="adult-adoption-forms-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/petitioner-s-account.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Petitioner's Account<span class="file-info">(PDF,&nbsp;159KB)</span></a></td>
+</tr>
+<tr>
+<td headers="adult-adoption-forms-2_heading_0">HEA 2757</td>
+<td headers="adult-adoption-forms-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/ohio-department-of-health_vital-statistics.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Ohio Department of Health/Vital Statistics<span class="file-info">(PDF,&nbsp;778KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Forms that must be submitted separately</strong></p>
+<table id="adult-adoption-forms-3" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="adult-adoption-forms-3_heading_0" style="width: 30%;">Form Number</th>
+<th id="adult-adoption-forms-3_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="adult-adoption-forms-3_heading_0">ePC-A-18.8A</td>
+<td headers="adult-adoption-forms-3_heading_1"><a href="/files/assets/probatecourt/v/5/documents/forms/adoption/proposed-adoption-certificate-for-adult.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Adoption Certificate for Adult<span class="file-info">(PDF,&nbsp;141KB)</span></a></td>
+</tr>
+<tr>
+<td headers="adult-adoption-forms-3_heading_0">ePC-A-19.1</td>
+<td headers="adult-adoption-forms-3_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/proposed-final-order-of-adoption-of-adult.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Final Order of Adoption of Adult<span class="file-info">(PDF,&nbsp;82KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<h2>Pre-Placement</h2>
+<p><strong>Forms required at case initiation</strong></p>
+<table id="pre-placement-forms-1" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="pre-placement-forms-1_heading_0" style="width: 30%;">Form Number</th>
+<th id="pre-placement-forms-1_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="pre-placement-forms-1_heading_0">PC-A-18.PP1</td>
+<td headers="pre-placement-forms-1_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/preplacement-application-and-affidavit.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Preplacement Application and Affidavit<span class="file-info">(PDF,&nbsp;172KB)</span></a></td>
+</tr>
+<tr>
+<td headers="pre-placement-forms-1_heading_0">ePC-A-18.SA</td>
+<td headers="pre-placement-forms-1_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/supplement-to-adoption-petition_pre-placement-application.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Supplement to Adoption Petition/Pre-Placement Application<span class="file-info">(PDF,&nbsp;221KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Birth Parent Placement cannot be e-Filed. Please bring with you to the Court</strong></p>
+<table id="pre-placement-forms-2" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="pre-placement-forms-2_heading_0" style="width: 30%;">Form Number</th>
+<th id="pre-placement-forms-2_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="pre-placement-forms-2_heading_0">PC-A-18.P1</td>
+<td headers="pre-placement-forms-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/application-for-placement.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Application for Placement<span class="file-info">(PDF,&nbsp;122KB)</span></a></td>
+</tr>
+<tr>
+<td headers="pre-placement-forms-2_heading_0">PC-A-18.P2</td>
+<td headers="pre-placement-forms-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/affadavit-application-for-placement.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Affadavit/Application for Placement<span class="file-info">(PDF,&nbsp;112KB)</span></a></td>
+</tr>
+<tr>
+<td headers="pre-placement-forms-2_heading_0">ePC-A-18.3</td>
+<td headers="pre-placement-forms-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/consent-to-adoption.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Consent to Adoption<span class="file-info">(PDF,&nbsp;239KB)</span></a></td>
+</tr>
+<tr>
+<td headers="pre-placement-forms-2_heading_0">ePC-A-18.P3</td>
+<td headers="pre-placement-forms-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/custody-affadavit.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Custody Affidavit<span class="file-info">(PDF,&nbsp;237KB)</span></a></td>
+</tr>
+<tr>
+<td headers="pre-placement-forms-2_heading_0">ePC-A-18.P4</td>
+<td headers="pre-placement-forms-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/affidavit-birth-parents-at-placement.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Affidavit/Birth Parents at Placement<span class="file-info">(PDF,&nbsp;3MB)</span></a></td>
+</tr>
+<tr>
+<td headers="pre-placement-forms-2_heading_0">ePC-A-18.P5e</td>
+<td headers="pre-placement-forms-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/proposed-entry-approving-placement.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Entry Approving Placement<span class="file-info">(PDF,&nbsp;82KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<h2>Private Placement</h2>
+<p><strong>Forms required at case initiation</strong></p>
+<table id="private-placement-1" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="private-placement-1_heading_0" style="width: 30%;">Form Number</th>
+<th id="private-placement-1_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="private-placement-1_heading_0">ePC-A-18.0</td>
+<td headers="private-placement-1_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/petition-for-adoption-of-minor.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Petition for Adoption of Minor<span class="file-info">(PDF,&nbsp;268KB)</span></a></td>
+</tr>
+<tr>
+<td headers="private-placement-1_heading_0">PC-1.E</td>
+<td headers="private-placement-1_heading_1"><a href="/files/assets/probatecourt/v/2/documents/forms/miscellaneous/entry-setting-hearing.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Entry Setting Hearing<span class="file-info">(PDF,&nbsp;162KB)</span></a></td>
+</tr>
+<tr>
+<td headers="private-placement-1_heading_0">ePC-A-18.9A</td>
+<td headers="private-placement-1_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/petitioner-s-account.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Petitioner's Account<span class="file-info">(PDF,&nbsp;159KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Forms required for this case subtype on or after case initiation</strong></p>
+<table id="private-placement-2" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="private-placement-2_heading_0" style="width: 30%;">Form Number</th>
+<th id="private-placement-2_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="private-placement-2_heading_0">HEA 2757</td>
+<td headers="private-placement-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/ohio-department-of-health_vital-statistics.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Ohio Department of Health/Vital Statistics<span class="file-info">(PDF,&nbsp;778KB)</span></a></td>
+</tr>
+<tr>
+<td headers="private-placement-2_heading_0">ePC-A-18.3B</td>
+<td headers="private-placement-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/affidavit-unknown-birth-parents.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Affidavit/Unknown Birth Parents<span class="file-info">(PDF,&nbsp;222KB)</span></a></td>
+</tr>
+<tr>
+<td headers="private-placement-2_heading_0">ePC-A-18.P3</td>
+<td headers="private-placement-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/custody-affadavit.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Custody Affidavit<span class="file-info">(PDF,&nbsp;237KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Forms that must be submitted separately</strong></p>
+<table id="private-placement-3" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="private-placement-3_heading_0" style="width: 30%;">Form Number</th>
+<th id="private-placement-3_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="private-placement-3_heading_0">ePC-A-18.5e</td>
+<td headers="private-placement-3_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/proposed-interlocutory-order-of-adoption.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Interlocutory Order of Adoption<span class="file-info">(PDF,&nbsp;83KB)</span></a></td>
+</tr>
+<tr>
+<td headers="private-placement-3_heading_0">ePC-A-18.8</td>
+<td headers="private-placement-3_heading_1"><a href="/files/assets/probatecourt/v/5/documents/forms/adoption/proposed-adoption-certificate-for-parents.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Adoption Certificate for Parents<span class="file-info">(PDF,&nbsp;114KB)</span></a></td>
+</tr>
+<tr>
+<td headers="private-placement-3_heading_0">ePC-A-18.6</td>
+<td headers="private-placement-3_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/proposed-final-decree-of-adoption-aio.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Final Decree of Adoption (After Interlocutory Order)<span class="file-info">(PDF,&nbsp;162KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<h2>Custodian Adoption</h2>
+<p><strong>Forms required at case initiation</strong></p>
+<table id="custodian-adoption-1" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="custodian-adoption-1_heading_0" style="width: 30%;">Form Number</th>
+<th id="custodian-adoption-1_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="custodian-adoption-1_heading_0">ePC-A-18.0</td>
+<td headers="custodian-adoption-1_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/petition-for-adoption-of-minor.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Petition for Adoption of Minor<span class="file-info">(PDF,&nbsp;268KB)</span></a></td>
+</tr>
+<tr>
+<td headers="custodian-adoption-1_heading_0">PC-1.E</td>
+<td headers="custodian-adoption-1_heading_1"><a href="/files/assets/probatecourt/v/2/documents/forms/miscellaneous/entry-setting-hearing.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Entry Setting Hearing<span class="file-info">(PDF,&nbsp;162KB)</span></a></td>
+</tr>
+<tr>
+<td headers="custodian-adoption-1_heading_0">ePC-A-18.2</td>
+<td headers="custodian-adoption-1_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/proposed-notice-of-hearing-on-petition-for-adoption.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Notice of Hearing on Petition for Adoption<span class="file-info">(PDF,&nbsp;191KB)</span></a></td>
+</tr>
+<tr>
+<td headers="custodian-adoption-1_heading_0">ePC-A-18.9A</td>
+<td headers="custodian-adoption-1_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/petitioner-s-account.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Petitioner's Account<span class="file-info">(PDF,&nbsp;159KB)</span></a></td>
+</tr>
+<tr>
+<td headers="custodian-adoption-1_heading_0">ePC-A-18.SA</td>
+<td headers="custodian-adoption-1_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/supplement-to-adoption-petition_pre-placement-application.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Supplement to Adoption Petition/Pre-Placement Application<span class="file-info">(PDF,&nbsp;221KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Forms required for this case subtype on or after case initiation</strong></p>
+<table id="custodian-adoption-2" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="custodian-adoption-2_heading_0" style="width: 30%;">Form Number</th>
+<th id="custodian-adoption-2_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="custodian-adoption-2_heading_0">HEA 2757</td>
+<td headers="custodian-adoption-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/ohio-department-of-health_vital-statistics.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Ohio Department of Health/Vital Statistics<span class="file-info">(PDF,&nbsp;778KB)</span></a></td>
+</tr>
+<tr>
+<td headers="custodian-adoption-2_heading_0">ePC-A-18.P3</td>
+<td headers="custodian-adoption-2_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/custody-affadavit.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Custody Affidavit<span class="file-info">(PDF,&nbsp;237KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Forms that must be submitted separately</strong></p>
+<table id="custodian-adoption-3" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="custodian-adoption-3_heading_0" style="width: 30%;">Form Number</th>
+<th id="custodian-adoption-3_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="custodian-adoption-3_heading_0">ePC-A-18.8</td>
+<td headers="custodian-adoption-3_heading_1"><a href="/files/assets/probatecourt/v/5/documents/forms/adoption/proposed-adoption-certificate-for-parents.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Adoption Certificate for Parents<span class="file-info">(PDF,&nbsp;114KB)</span></a></td>
+</tr>
+<tr>
+<td headers="custodian-adoption-3_heading_0">PC-A-18.7</td>
+<td headers="custodian-adoption-3_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/proposed-final-decree-of-adoption-wio.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Final Decree of Adoption (Without Interlocutory Order)<span class="file-info">(PDF,&nbsp;137KB)</span></a></td>
+</tr>
+<tr>
+<td headers="custodian-adoption-3_heading_0">ePC-A-19.4</td>
+<td headers="custodian-adoption-3_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/notice-to-the-child-support-enforcement-agency.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Notice to the Child Support Enforcement Agency<span class="file-info">(PDF,&nbsp;238KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>The below forms are not e-Filed. Please bring with you to the hearing</strong></p>
+<table id="custodian-adoption-4" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="custodian-adoption-4_heading_0" style="width: 30%;">Form Number</th>
+<th id="custodian-adoption-4_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="custodian-adoption-4_heading_0">ePC-A-18.3</td>
+<td headers="custodian-adoption-4_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/consent-to-adoption.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Consent to Adoption<span class="file-info">(PDF,&nbsp;239KB)</span></a></td>
+</tr>
+<tr>
+<td headers="custodian-adoption-4_heading_0">PC-A-18.3A</td>
+<td headers="custodian-adoption-4_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/consent-of-minor-to-adoption.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Consent of Minor to Adoption<span class="file-info">(PDF,&nbsp;116KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+<h2>Miscellaneous Forms</h2>
+<table id="misc-forms" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="misc-forms_heading_0" style="width: 30%;">Form Number</th>
+<th id="misc-forms_heading_1" style="width: 70%;">Form Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="misc-forms_heading_0">PC-A-19.8</td>
+<td headers="misc-forms_heading_1"><a href="/files/assets/probatecourt/v/7/documents/forms/adoption/adoption-information-request.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Adoption Information Request<span class="file-info">(PDF,&nbsp;206KB)</span></a></td>
+</tr>
+<tr>
+<td headers="misc-forms_heading_0">ePC-A-18.8AM</td>
+<td headers="misc-forms_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/amended-adoption-certificate-for-parents.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Amended Adoption Certificate for Parents<span class="file-info">(PDF,&nbsp;136KB)</span></a></td>
+</tr>
+<tr>
+<td headers="misc-forms_heading_0">PC-A-18.0A</td>
+<td headers="misc-forms_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/amended-petition-for-adoption-of-minor.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Amended Petition for Adoption of Minor<span class="file-info">(PDF,&nbsp;238KB)</span></a></td>
+</tr>
+<tr>
+<td headers="misc-forms_heading_0">PC-A-18.7A</td>
+<td headers="misc-forms_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/amended-proposed-final-decree-of-adoption-wio.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Amended Proposed Final Decree of Adoption (Without Interlocutory Order)<span class="file-info">(PDF,&nbsp;163KB)</span></a></td>
+</tr>
+<tr>
+<td headers="misc-forms_heading_0">ePC-A-18.10</td>
+<td headers="misc-forms_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/certificate-of-service-by-adoption-assessor.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Certificate of Service by Adoption Assessor<span class="file-info">(PDF,&nbsp;233KB)</span></a></td>
+</tr>
+<tr>
+<td headers="misc-forms_heading_0">PC-19.6</td>
+<td headers="misc-forms_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/affidavit-for-service-by-publication.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Affidavit for Service by Publication<span class="file-info">(PDF,&nbsp;185KB)</span></a></td>
+</tr>
+<tr>
+<td headers="misc-forms_heading_0">ePC-A-19.4</td>
+<td headers="misc-forms_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/notice-to-the-child-support-enforcement-agency.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Notice to the Child Support Enforcement Agency<span class="file-info">(PDF,&nbsp;238KB)</span></a></td>
+</tr>
+<tr>
+<td headers="misc-forms_heading_0">ePC-A-18.RP1</td>
+<td headers="misc-forms_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/relative-application-for-placement.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Relative Application for Placement<span class="file-info">(PDF,&nbsp;112KB)</span></a></td>
+</tr>
+<tr>
+<td headers="misc-forms_heading_0">ePC-A-18.RP2e</td>
+<td headers="misc-forms_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/proposed-entry-approving-relative-placement.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Entry Approving Relative Placement<span class="file-info">(PDF,&nbsp;83KB)</span></a></td>
+</tr>
+<tr>
+<td headers="misc-forms_heading_0">PC-A-19.3</td>
+<td headers="misc-forms_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/adoption/proposed-order-for-ohio-birth-record-for-foreign-born-child.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Order for Ohio Birth Record for Foreign Born Child<span class="file-info">(PDF,&nbsp;116KB)</span></a></td>
+</tr>
+<tr>
+<td headers="misc-forms_heading_0">PC-1.De</td>
+<td headers="misc-forms_heading_1"><a href="/files/assets/probatecourt/v/1/documents/forms/miscellaneous/entry-continuing-hearing.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Proposed Entry Continuing Hearing<span class="file-info">(PDF,&nbsp;161KB)</span></a></td>
+</tr>
+<tr>
+<td headers="misc-forms_heading_0">PC-1.D</td>
+<td headers="misc-forms_heading_1"><a href="/files/assets/probatecourt/v/4/documents/forms/miscellaneous/application-for-continuance-of-hearing.pdf" target="_blank" class="document ext-pdf"><i aria-hidden="true"></i>Application for Continuance of Hearing<span class="file-info">(PDF,&nbsp;221KB)</span></a></td>
+</tr>
+</tbody>
+</table>
+
+
+      
+        
+            
+        
+    </div>
+    
+    
+</div><!--normalTemplateEnd-->
+                            
+                            
+                            
+							            </div>
+						            </div>
+					            </div>
+                        
+                            </div>
+                        </div>
+                        <div class="back-to-top-container text-center">
+                            <a href="#body-top" id="back-to-top"><i aria-hidden="true"></i><span class="js-visuallyhidden">Back to top</span></a>
+                        </div>
+                </div>
+            </div><!--groupTemplateEnd-->
+            <footer>
+                
+                    <div class="footer-outer-container footer-first-row">
+                        <div class="footer-container clearfix">
+                            <div class="grid grid-pad">
+                                <div class="col-xs-12 col-s-6 col-m-4 col-lg-4 visuallyhidden" >
+	
+	<h2>Site Footer</h2>
+
+
+	
+	
+</div><div class="col-xs-12 col-s-12 col-m-12 col-lg-12 visuallyhidden" >
+	
+	<h2>Site Footer</h2>
+
+
+	
+	
+</div><div class="col-xs-12 col-s-12 col-m-6 col-lg-3 contact-widget" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">Contact Us</h3>
+			
+	<p>373 S. High Street<br />
+22nd Floor<br />
+Columbus, Ohio 43215</p>
+<p class="footer-map-link"><a href="https://maps.app.goo.gl/K8HctW7t3hjXU5mb8" target="_blank">View on Map</a></p>
+<p>Phone: <a href="tel:6145253894">(614) 525-3894</a><br />
+Email: <a href="mailto:probate@franklincountyohio.gov">probate@franklincountyohio.gov</a></p>
+
+
+	
+	
+</div><div class="col-xs-12 col-s-12 col-m-6 col-lg-3 social-media-widget" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">Share &amp; Connect</h3>
+			
+	
+	<ul class="footer-links with-icons social-media-links">  <li class="footer-link-">
+	<a href="https://probate.franklincountyohio.gov/About/Employment-Opportunities" target="_self"  >
+<i aria-hidden="true"></i>Employment Opportunities
+</a>
+</li>
+           </ul>
+	
+</div>
+                            </div>
+                        </div>
+                    </div>
+                
+                <div class="footer-outer-container footer-second-row">
+                    <div class="footer-container clearfix">
+                        <div class="grid grid-pad footer-secondary-links">
+                            <div class="col-xs-12 col-m-7">
+                                
+                                    <div><a href="https://probate.franklincountyohio.gov/About/Discalimer-and-Privacy" target="_self"  >Disclaimer & Privacy Statement</a>&nbsp;| <a href="https://probate.franklincountyohio.gov/Sitemap" target="_self"  >Sitemap</a>&nbsp;| <a href="https://www.franklincountyohio.gov/Admin-Area/Site-Management/Site-Footer/Sub-Footer-Links/Accessibility-Statement/Franklin-County-Accessibility-Statement" target="_blank"  >Accessibility Statement</a></div>
+                                
+                            </div>
+                            <div class="col-xs-12 col-m-5 powered-by">
+                                <div class="right">
+                                    &copy; 2026 Franklin County Court of Common Pleas, Probate Division, Ohio&nbsp;|&nbsp;<span class="powered-by">Powered by <a href="https://granicus.com/solution/govaccess/opencities/" target="_blank">Granicus</a></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="/files/oc-resources/e521d8c4-2ade-4311-808c-94cdb3bcc80b/JsTextSnippets.js?ocsvclang=en-US" type="text/javascript"></script><script></script>
+    
+    
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-230JR668GT"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'G-230JR668GT');
+</script>
+    
+    
+
+<script type="text/javascript">
+//<![CDATA[
+window.__TsmHiddenField = $get('ctl04_seamless_script_manager_TSM');//]]>
+</script>
+</form>
+</body>
+</html>
