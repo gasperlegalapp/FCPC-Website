@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang="en"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en-US">
+<!--<![endif]-->
+<head>
+	<!-- Published by OpenCities, 1.38.1.0 -->
+
+    
+        
+    
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="theme-color" content="#FFFFFF"/>
+    <title>Court Pamphlets | Franklin County Probate Court, Ohio</title>
+	<meta name="generator" content="OpenCities - https://granicus.com/product/opencities" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Using mobile-web-app-capable for now to enable full-screen experience on supported platforms -->
+    <!-- Note: This tag works mainly on Android Chrome. It does NOT enable full-screen mode on iOS Safari. -->
+    <!-- For iOS, the correct tag is: <meta name="apple-mobile-web-app-capable" content="yes"> -->
+    <!-- TODO: Monitor for updated meta tag standards from Apple or other browser vendors -->
+    <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="description" content="This section provides informational pamphlets designed to help you understand common Probate Court processes, requirements, and available resources. These materials offer general guidance to assist the public in preparing for and navigating court-related matters." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets" />
+    <meta property="og:title" content="Court Pamphlets" />
+    <meta property="og:description" content="This section provides informational pamphlets designed to help you understand common Probate Court processes, requirements, and available resources. These materials offer general guidance to assist the public in preparing for and navigating court-related matters." />
+    <meta property="twitter:card" content="summary" />
+    <meta property="twitter:title" content="Court Pamphlets" />
+    <meta property="twitter:description" content="This section provides informational pamphlets designed to help you understand common Probate Court processes, requirements, and available resources. These materials offer general guidance to assist the public in preparing for and navigating court-related matters." />
+    <link rel="canonical" href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets" />
+
+    
+    <link rel="icon" type="image/png" href="/files/ocfavicon/ProbateCourt/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="/files/ocfavicon/ProbateCourt/favicon.svg" />
+<link rel="shortcut icon" href="/files/ocfavicon/ProbateCourt/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/files/ocfavicon/ProbateCourt/apple-touch-icon.png" />
+<link rel="manifest" href="/files/ocfavicon/ProbateCourt/site.webmanifest" />
+    <script>
+        (function () {
+            if (window.__UNLOAD_LAZY_PATCH__) return;
+            window.__UNLOAD_LAZY_PATCH__ = true;
+
+            var supportsPageHide = ("onpagehide" in window);
+            var mappedType = supportsPageHide ? "pagehide" : "beforeunload";
+            var nativeAdd = window.addEventListener;
+            var nativeRemove = window.removeEventListener;
+            var unloadMap = null;
+            var patched = false;
+
+            function ensurePatched() {
+                if (patched) return;
+                unloadMap = new WeakMap();
+
+                window.addEventListener = function (type, listener, options) {
+                    if (type === "unload") {
+                        var wrapped = function (evt) {
+                            if (supportsPageHide && evt.persisted) return;
+                            listener.call(this, evt);
+                        };
+                        unloadMap.set(listener, wrapped);
+                        return nativeAdd.call(this, mappedType, wrapped, options);
+                    }
+                    return nativeAdd.call(this, type, listener, options);
+                };
+
+                window.removeEventListener = function (type, listener, options) {
+                    if (type === "unload") {
+                        var wrapped = unloadMap.get(listener);
+                        if (wrapped) {
+                            nativeRemove.call(this, mappedType, wrapped, options);
+                            unloadMap.delete(listener);
+                        }
+                        return;
+                    }
+                    return nativeRemove.call(this, type, listener, options);
+                };
+
+                var orig = null;
+                Object.defineProperty(window, "onunload", {
+                    configurable: true, enumerable: true,
+                    get: function () { return orig; },
+                    set: function (h) {
+                        orig = h;
+                        if (typeof h === "function") window.addEventListener("unload", h);
+                    }
+                });
+                patched = true;
+            }
+
+            window.addEventListener = function (type, listener, options) {
+                if (type === "unload") {
+                    ensurePatched();
+                    return window.addEventListener(type, listener, options);
+                }
+                return nativeAdd.call(this, type, listener, options);
+            };
+
+            window.removeEventListener = function (type, listener, options) {
+                if (type === "unload" && !patched) {
+                    return;
+                }
+                return nativeRemove.call(this, type, listener, options);
+            };
+
+            function patchTelerik() {
+                ensurePatched();
+                var ns = window.RadAjaxNamespace;
+                if (!ns || !ns.EventManager || !ns.EventManager.Add || ns.EventManager.__UnloadPatched) return;
+                var origAdd = ns.EventManager.Add;
+                ns.EventManager.Add = function (el, evtName, handler, clientId) {
+                    if (el === window && evtName === "unload") {
+                        return window.addEventListener("unload", handler);
+                    }
+                    return origAdd.call(this, el, evtName, handler, clientId);
+                };
+                ns.EventManager.__UnloadPatched = true;
+            }
+
+            if (window.RadAjaxNamespace)
+                patchTelerik();
+            else (window.requestIdleCallback || function (cb)
+            {
+                setTimeout(cb, 120);
+            })(patchTelerik);
+        })();
+    </script>
+    <!-- Preconnecting to Google Fonts servers -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Defer Roboto font loading to avoid render-blocking -->
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            const robotoLink = document.createElement('link');
+            robotoLink.rel = 'stylesheet';
+            robotoLink.href = 'https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap';
+            document.head.appendChild(robotoLink);
+        });
+    </script>
+
+    <style>
+        .gm-style, .gm-style * {
+            font-family: 'Roboto', system-ui, -apple-system, "Segoe UI", Arial, sans-serif !important;
+        }
+    </style>
+
+    <script>
+        document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, "js");
+    </script>
+    
+    
+        
+            <script type="text/javascript">
+                window.__oc_flags_ImprovedBreakpointEventHandling = true;
+            </script>
+            
+        
+    
+    
+    
+        <script type="text/javascript">
+            var __metaQueryBreakpoints = {
+                'sc-size-4': '(max-width: 480px)',
+                'sc-size-3': '(min-width: 480px) and (max-width: 768px)',
+                'sc-size-2': '(min-width: 768px) and (max-width: 992px)',
+                'sc-size-1': '(min-width: 992px)'
+            }
+
+            var __ocSizePoints = [
+                { min: 0, name: 'sc-size-4' },
+                { min: 480, name: 'sc-size-3' },
+                { min: 768, name: 'sc-size-2' },
+                { min: 992, name: 'sc-size-1' }
+            ];
+
+        </script>
+    
+
+    <!-- Framework Section -->
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>window.jQuery || document.write('<script src="/files/templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/jquery-3.7.1.min.js?seamlessts=639311627206231296" ><\/script>')</script>
+
+    <!--Google Maps API Loader – Improved Version to avoid Warning
+    This script loads the Google Maps JavaScript API using a dynamic and async method.
+    It replaces the old static <script> tag to avoid performance warnings from Google.
+
+    Dynamically creates the <script> tag with loading = async for better performance
+    Builds the API URL with required libraries(places, geometry, marker, geocoding)
+    Uses a Promise and callback(google.maps.__ib__) to confirm when the script is ready
+
+    It Avoids Google’s warning about direct script loading
+    Improves page load speed by loading the API asynchronously-->
+
+    
+    <script src="/files/templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/modernizr.custom.710f3bf.js?seamlessts=639311627206231296" defer></script>
+    
+    <!--// End Framework Section -->
+    <!-- OpenCities Section -->
+    <script>
+        var OpenCities = OpenCities || {};
+        OpenCities.Paths = {
+            SiteTemplate: '/files/templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/',
+            ThemePath: '/files/templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/'
+        };
+    </script>
+    <script src='/ocapi/ea56eb51-00fd-4eb5-9b7b-753e74ddbdfe/en-US/websitesettings.js'></script>
+    <script src="/files/templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/oc_head.js?applied=20260317113833"></script>
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/oc_grid.css~oc_style.css~oc_wizard_style.css~oc_main.css~oc_forms.css~oc_wizard.css~oc_wizard_menu.css~oc_main_s1.css~oc_wizard_s1.css~oc_wizard_menu_s1.css~oc_grid_s1.css~OcScriptCombine_Minify0?uniqueid=20260317113833" rel="stylesheet" type="text/css">
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/client_style.css~client.css~client_menu.css~client_s1.css~client_menu_s1.css~client_forms.css~OcScriptCombine_Minify0?uniqueid=20260317113833" rel="stylesheet" type="text/css">
+    <script>
+(function (BackgroundSettings, $, undefined) {
+    BackgroundSettings.initialise = function () {
+        this.Application = {"CSSSelector":".background-container","EnableFade":false,"MediaType":"image"};
+    };
+} (OpenCities.BackgroundSettings = OpenCities.BackgroundSettings || {}, jQuery));
+OpenCities.BackgroundSettings.initialise();
+</script>
+    
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<link href="/files/oc-templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/oc_print.css~client_print.css~OcScriptCombine_Minify0?uniqueid=20260317113833" rel="stylesheet" type="text/css" media="print">
+    <!-- Script Combine. To enter debug mode for this browser session, enter OcScriptCombineDebug=true as a querystring -->
+<script src="/files/oc-templates/00000000-0000-0000-0000-000000000000/0e283e0b-76ae-452c-b897-a24279cea79e/v/68/external_plugins.js~oc_form_helper.js~oc_main.js~plugins.js~oc_main_init.js~OcScriptCombine_Minify0?uniqueid=20260317113833" defer="true"></script>
+    <script async src="https://docaccess.com/docbox.js"></script>
+    
+
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="DYTCK-JM9C8-ED4EP-C3GGK-Z575H",function(){function e(){if(!r){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.appendChild(e),r=!0}}function t(e){r=!0;var n,t,a,i,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",i=(a.frameElement||a).style,i.width=0,i.height=0,i.border=0,i.display="none",o.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void 0;",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=14,window.BOOMR.url=n+"DYTCK-JM9C8-ED4EP-C3GGK-Z575H";var i=document.currentScript||document.getElementsByTagName("script")[0],o=i.parentNode,r=!1,d=document.createElement("link");if(d.relList&&"function"==typeof d.relList.supports&&d.relList.supports("preload")&&"as"in d)window.BOOMR.snippetMethod="p",d.href=window.BOOMR.url,d.rel="preload",d.as="script",d.addEventListener("load",e),d.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!r)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.appendChild(d);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="vsdpvzix37yze2zjod3a-f-e3c4e8862-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,o={"ak.v":"41","ak.cp":"1995795","ak.ai":parseInt("1075935",10),"ak.ol":"0","ak.cr":24,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"10a06e5e","ak.r":43883,"ak.a2":n,"ak.m":"dscb","ak.n":"essl","ak.cport":18505,"ak.gh":"23.205.103.146","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1797878006","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==t3r2mL0jMeLaBk//I+CZV88TpkLDwoqDRT1DRuh7LGg+ULk/fh3OeKeC4lrsno1p7tzordBbA8Q0On0ijqlOm+F4e2e4q75T8DXNyrFLp7MGiBv2o/9RQPdUeROmlNFJPYsAOmXhjRDQZNT8U1MF0stDzZQpFl4vyvNOlPMLIhuQC1hgvXWXVZ+oB71fdbH9v+Ftnk3+QlAJrKunkz8Zo2a1t7qMlGKBWCoisPZyLNhEMcKUFKg3LJRj9c21VkiJU/bOIbVeYWePeRy2CQTROylLUR2bxMnWlj940pfSUm/YPia1IJV8D8M3EOu7mHZ+Fk3LM52BwCNGgHw72GF41lcGoSyrGkv3H07AvQvJd9X10Bml6nrf+gdiuFgFc5Yaz8RDFDLs+dJRYU/irhnK4gXpsevtLlukPvFVrGygZTA=","ak.pv":"390","ak.dpoabenc":"","ak.tf":i};if(""!==t)o["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))o["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(o)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:o,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body class="body layout-modern  site-search-always-visble  content-type-oc-general content-template-oc-full-width-without-image group-template-oc-full-width-with-default-header page-name-court-pamphlets page-sequence-4 page-depth-3 page-section-2 website-type-primary device-desktop " id="body-top">
+    <div id="skip-to-content-container">
+        <a href="#main-content" class="visuallyhidden focusable" id="skip-to-content-link">Skip to main content</a>
+    </div>
+    <script>
+        // OCNOW-11988 (Cursor): Proactively focus skip link when returning from browser chrome.
+        // Must run inline (not deferred oc_main.js) so focus is intercepted before NVDA speaks footer.
+        (function () {
+            var awaitingReentry = false;
+            var inertSupported = 'inert' in HTMLElement.prototype;
+
+            function isExplicitlyOutsideDocument(node) {
+                return node != null && !document.documentElement.contains(node);
+            }
+
+            function getSkipContainer() {
+                return document.getElementById('skip-to-content-container');
+            }
+
+            function getSkipLink() {
+                return document.getElementById('skip-to-content-link');
+            }
+
+            function applyGuard() {
+                awaitingReentry = true;
+                if (!inertSupported) {
+                    return;
+                }
+                var skipContainer = getSkipContainer();
+                var children = document.body.children;
+                for (var i = 0; i < children.length; i++) {
+                    if (children[i] !== skipContainer) {
+                        children[i].setAttribute('inert', '');
+                    }
+                }
+            }
+
+            function clearGuard() {
+                awaitingReentry = false;
+                if (!inertSupported) {
+                    return;
+                }
+                var children = document.body.children;
+                for (var i = 0; i < children.length; i++) {
+                    children[i].removeAttribute('inert');
+                }
+            }
+
+            function isSkipLinkElement(target) {
+                if (!target) {
+                    return false;
+                }
+                var skipContainer = getSkipContainer();
+                return target.id === 'skip-to-content-link' ||
+                    (skipContainer && skipContainer.contains(target));
+            }
+
+            function focusSkipLink() {
+                var skipLink = getSkipLink();
+                if (!skipLink) {
+                    return;
+                }
+                if (window.scrollY > 0) {
+                    window.scrollTo(0, 0);
+                }
+                skipLink.focus({ preventScroll: true });
+            }
+
+            function scheduleGuardIfDocumentLostFocus() {
+                window.setTimeout(function () {
+                    if (!document.hasFocus()) {
+                        applyGuard();
+                    }
+                }, 0);
+            }
+
+            document.addEventListener('focusout', function (e) {
+                if (isExplicitlyOutsideDocument(e.relatedTarget)) {
+                    applyGuard();
+                }
+            }, true);
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Tab') {
+                    scheduleGuardIfDocumentLostFocus();
+                } else if (e.key === 'F6' || (e.key === 'l' && e.ctrlKey)) {
+                    scheduleGuardIfDocumentLostFocus();
+                }
+            }, true);
+
+            window.addEventListener('focus', function () {
+                if (!awaitingReentry) {
+                    return;
+                }
+                applyGuard();
+                focusSkipLink();
+            }, true);
+
+            document.addEventListener('focusin', function (e) {
+                var reentryFromChrome = awaitingReentry || isExplicitlyOutsideDocument(e.relatedTarget);
+                if (!reentryFromChrome) {
+                    return;
+                }
+                if (isSkipLinkElement(e.target)) {
+                    clearGuard();
+                    return;
+                }
+                applyGuard();
+                focusSkipLink();
+                clearGuard();
+            }, true);
+        })();
+    </script>
+    <form name="mainForm" method="post" action="/About/Court-Information/Court-Pamphlets" id="mainForm">
+<input type="hidden" name="ctl04_seamless_script_manager_TSM" id="ctl04_seamless_script_manager_TSM" value="" />
+<input type="hidden" name="__SEAMLESSVIEWSTATE" id="__SEAMLESSVIEWSTATE" value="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" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="" />
+
+
+<script src="/Telerik.Web.UI.WebResource.axd?_TSM_HiddenField_=ctl04_seamless_script_manager_TSM&amp;compress=1&amp;_TSM_CombinedScripts_=%3b%3bSystem.Web.Extensions%2c+Version%3d4.0.0.0%2c+Culture%3dneutral%2c+PublicKeyToken%3d31bf3856ad364e35%3aen-US%3a5be0f87d-5de1-47e7-ad47-5024518166a0%3aea597d4b%3bOpenCities.CustomControls%3aen-US%3a294f7017-f10f-4b34-9659-8a12609cdc9b%3a8e1d32bf" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=9o2ogSMmvYdAZoVPyqeQC3sIZgeEu2Iluf8Al7Om8tFIbpJfwkvggVYdJWYXdVJMLd6xX-hjWP3hjJA8u5bycusZ0kNIa_t-faMYTPYbn3e3GL2xqIWq9rXlAe4pObg8MlbrwG40Qc6xFgMqeiz-2xVj_CNfLpKw3j_EZuo6GbKzL-6CGteONvH7mgtx9PoZia7HCnw6Br27YjuV0wpPI5EM0n6KZvUe9bloBkf4AXzwbFX4CdVVyPrhtXveZO8hZZlb_39jZVFCYWPWmYZZHwgmi-51CxPKRh5GvTjg5EHRtG0-177pzJnIK3khFCFUipClOQd_KEL03ipMKCfxczDkXhlXxdZ5g18N7TXeI2JIEVmydEgx64-Zbp84mU-mf4-rfP6jTPHuxZwLbu1Kc8Zno89rTUcgPml-40Y1Fqm1eyAYUD1NIBG17Xb-9Bip0" type="text/javascript"></script>
+    
+<script type="text/javascript">
+    try{
+        function SeamlessEndRequestHandler(sender, args) {
+            try {
+                var dataItems = args.get_dataItems();
+                if(dataItems.ctl04_seamless_script_manager)
+                    document.getElementById('__SEAMLESSVIEWSTATE').value = dataItems.ctl04_seamless_script_manager;
+            }
+            catch (e) { }
+        }
+
+        Sys.WebForms.PageRequestManager.getInstance().add_endRequest(SeamlessEndRequestHandler);
+    }
+    catch (e) { }
+</script>
+
+    <div class="unsupported-browser-warning js-element"></div>
+    
+    <div hidden>
+        <span id="new-window-0">opens in new tab or window </span>
+    </div>
+    <div class="overlay-container"></div>
+    
+    <div class="background-container">
+        <div class="page-container">
+            <!-- OC Layout Element GROUP TEMPLATE -->
+            <!--groupTemplateStart--><header>
+            <div class="toolbar-outer-container">
+  <div class="toolbar-inner-container clearfix">
+    <div class="toolbar-item toolbar-quicklinks toolbar-display-dropdown">
+	<button type="button" aria-controls="toolbar-quicklinks-drop-down" aria-expanded="false" class="toolbar-button toolbar-button-quicklinks js-element"><span>Quick Links</span><i aria-hidden="true"></i></button>	
+	<div id="toolbar-quicklinks-drop-down" class="toolbar-drop-down toolbar-quicklinks-drop-down clearfix">
+		<ul>
+		  <li><a href="https://probate.franklincountyohio.gov/Home/Contact" class="oc-icon-b oc-i--none link-type-internal"><span>Contact</span></a></li>
+		</ul>
+	</div>
+</div><div class="toolbar-item toolbar-language notranslate toolbar-display-dropdown"><div class="no-js-element">
+		  <ul>
+		    <li id="toolbar-language-option-en-us-noscript"><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=en-US" class="lang-item lang-en-us" data-translate-to="en-us" lang="en-US">English (United States)<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-ar-noscript"><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=ar" class="lang-item lang-ar" data-translate-to="ar" lang="en">Arabic<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-zh-cn-noscript"><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=zh-CN" class="lang-item lang-zh-cn" data-translate-to="zh-cn" lang="en">Chinese (Simplified)<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-fr-noscript"><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=fr" class="lang-item lang-fr" data-translate-to="fr" lang="en">French<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-ht-noscript"><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=ht" class="lang-item lang-ht" data-translate-to="ht" lang="en">Haitian Creole<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-hi-noscript"><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=hi" class="lang-item lang-hi" data-translate-to="hi" lang="en">Hindi<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-ko-noscript"><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=ko" class="lang-item lang-ko" data-translate-to="ko" lang="en">Korean<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-ne-noscript"><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=ne" class="lang-item lang-ne" data-translate-to="ne" lang="en">Nepali<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-ru-noscript"><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=ru" class="lang-item lang-ru" data-translate-to="ru" lang="en">Russian<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-so-noscript"><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=so" class="lang-item lang-so" data-translate-to="so" lang="en">Somali<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-es-noscript"><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=es" class="lang-item lang-es" data-translate-to="es" lang="en">Spanish<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-uk-noscript"><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=uk" class="lang-item lang-uk" data-translate-to="uk" lang="en">Ukrainian<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li id="toolbar-language-option-vi-noscript"><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=vi" class="lang-item lang-vi" data-translate-to="vi" lang="en">Vietnamese<span class="visuallyhidden"> Select this as your preferred language</span></a></li>
+          </ul>
+		</div>
+	<button type="button" role="combobox" aria-controls="toolbar-language-drop-down" aria-expanded="false" aria-haspopup="listbox" aria-autocomplete="none" aria-labelledby="toolbar-language-label" class="toolbar-button toolbar-button-language js-element">  
+        <span class="toolbar-language-globe-icon" aria-hidden="true"></span>
+        <span id="toolbar-language-label" class="current-language">
+            Select a language to translate to
+		</span>
+		<i aria-hidden="true"></i>
+	</button>
+	<div id="toolbar-language-drop-down" role="listbox" aria-label="Available languages" class="toolbar-drop-down toolbar-language-drop-down js-element clearfix">
+		<ul role="group">
+		    <li role="presentation"><a id="toolbar-language-option-en-us" role="option" aria-selected="true" href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=en-US" class="lang-item lang-en-us" data-translate-to="en-us" lang="en-US">English (United States)<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-ar" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=ar" class="lang-item lang-ar" data-translate-to="ar" lang="en">Arabic<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-zh-cn" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=zh-CN" class="lang-item lang-zh-cn" data-translate-to="zh-cn" lang="en">Chinese (Simplified)<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-fr" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=fr" class="lang-item lang-fr" data-translate-to="fr" lang="en">French<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-ht" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=ht" class="lang-item lang-ht" data-translate-to="ht" lang="en">Haitian Creole<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-hi" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=hi" class="lang-item lang-hi" data-translate-to="hi" lang="en">Hindi<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-ko" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=ko" class="lang-item lang-ko" data-translate-to="ko" lang="en">Korean<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-ne" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=ne" class="lang-item lang-ne" data-translate-to="ne" lang="en">Nepali<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-ru" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=ru" class="lang-item lang-ru" data-translate-to="ru" lang="en">Russian<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-so" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=so" class="lang-item lang-so" data-translate-to="so" lang="en">Somali<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-es" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=es" class="lang-item lang-es" data-translate-to="es" lang="en">Spanish<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-uk" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=uk" class="lang-item lang-uk" data-translate-to="uk" lang="en">Ukrainian<span class="visuallyhidden"> Select this as your preferred language</span></a></li><li role="presentation"><a id="toolbar-language-option-vi" role="option" aria-selected="false" href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets?oc_lang=vi" class="lang-item lang-vi" data-translate-to="vi" lang="en">Vietnamese<span class="visuallyhidden"> Select this as your preferred language</span></a></li>
+        </ul>
+	</div></div>
+  </div>
+</div>
+            <div class="header-outer-container">
+    <div class="header-container header-layout-4  clearfix">
+			<div class="header-site-logo">
+				<a href="https://probate.franklincountyohio.gov/Home" lang="en-US" aria-label="Franklin County Court of Common Pleas, Probate Division, Ohio - Home - Logo">
+				</a>
+			</div>
+      
+		    <div class="mobile-search-btn js-element">
+		        <button><i aria-hidden="true"></i><span class="mobile-search-btn-text"><span class="visuallyhidden">Open </span>Search</span></button>
+		    </div>
+		    <div class="header-website-settings">
+                <button id="btn-mob-nav" type="button" aria-expanded="false" aria-controls="nav">
+                    <i aria-hidden="true"></i><span class="side-menu-btn-text">Menu</span>
+                </button>
+        	</div>
+          <div class="navigation-outer-container">
+	<div id="nav" role="navigation" class="navigation-container  navigation-container-option-8" data-menu-type="horizontal" aria-label="primary">
+        <div class="grid">
+            <div class="col-xs-12">              
+                <ul class="sf-menu mega-menu" id="sc-main-menu"><li class="nav-section-quarters-1 nav-active-path  first-item nav-item-seq-1">
+<a href="https://probate.franklincountyohio.gov/About" class="nav-level-1 nav-has-children"  target="">
+	<i class="item-icon" aria-hidden="true"></i><span class="item-text">About</span>
+</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-1" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-1" class="second-level-container ch-13">
+
+          
+            <li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Judge-Mackey" class=""  target="">Judge Mackey</a></li><li class="second-level-item nav-active-path "><a href="https://probate.franklincountyohio.gov/About/Court-Information" class="nav-has-children"  target="">Court Information</a><button aria-label="Expand" aria-controls="sc-menu-third-level-nav-item-seq-1-nav-item-seq-2" class="mobnav-subarrow-child"><i aria-hidden="true"></i>
+              </button>
+<ul  id="sc-menu-third-level-nav-item-seq-1-nav-item-seq-2" class="third-level-container">
+          
+            <li  class="third-level-item  "><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Costs"  target="">Court Costs</a></li><li  class="third-level-item  "><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Hours"  target="">Court Hours</a></li><li  class="third-level-item  "><a href="https://probate.franklincountyohio.gov/About/Court-Information/Courthouse-Directions"  target="">Courthouse Directions</a></li><li  class="third-level-item nav-active-path nav-active-page"><a href="https://probate.franklincountyohio.gov/About/Court-Information/Court-Pamphlets"  target="">Court Pamphlets</a></li><li  class="third-level-item  "><a href="https://probate.franklincountyohio.gov/About/Court-Information/Mission-Statement"  target="">Mission Statement</a></li></ul></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Community-Resources" class=""  target="">Community Resources</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Disclaimer-and-Privacy" class=""  target="">Disclaimer And Privacy Statement</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/e-Filing" class=""  target="">e-Filing</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/e-Hearing-Locator" class=""  target="">e-Hearing Locator</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/e-Meeting-Locator" class=""  target="">e-Meeting Locator</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Employment-Opportunities" class=""  target="">Employment Opportunities</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Interpretation-Services" class=""  target="">Interpretation Services</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Media-Access" class=""  target="">Media Access</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Ohio-Probate-Courts" class=""  target="">Ohio Probate Courts</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Related-Links" class=""  target="">Related Links</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/About/Small-Estate-Resource-Center" class=""  target="">Small Estate Resource Center</a></li></ul></li>
+          
+            <li class="nav-section-quarters-1   nav-item-seq-2">
+<a href="https://probate.franklincountyohio.gov/Departments" class="nav-level-1 nav-has-children"  target="">Departments</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-2" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-2" class="second-level-container ch-13">
+
+          
+            <li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Adoption" class=""  target="">Adoption</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Birth-Correction-Delayed-Birth-Registration" class=""  target="">Birth Correction / Delayed Birth Registration</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Certified-Records" class=""  target="">Certified Records</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Civil-Litigation" class=""  target="">Civil Litigation</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Custodial-Accounts" class=""  target="">Custodial Accounts</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Estates-Large" class=""  target="">Estates (Large)</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Estates-Small" class=""  target="">Estates (Small)</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Guardianship" class=""  target="">Guardianship</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Marriage" class=""  target="">Marriage</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Mediation" class=""  target="">Mediation</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Name-Change" class=""  target="">Name Change</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Involuntary-Civil-Commitments" class=""  target="">Involuntary Civil Commitments</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Departments/Unclaimed-Funds" class=""  target="">Unclaimed Funds</a></li></ul></li>
+          
+            <li class="nav-section-quarters-2   nav-item-seq-3">
+<a href="https://probate.franklincountyohio.gov/Forms" class="nav-level-1 nav-has-children"  target="">Forms</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-3" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-3" class="second-level-container ch-18">
+
+          
+            <li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Adoption-Forms" class=""  target="">Adoption Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Advance-Directives-Forms" class=""  target="">Advance Directives Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Birth-Records-Forms" class=""  target="">Birth Records Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Civil-Forms" class=""  target="">Civil Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Custodial-Account-Forms" class=""  target="">Custodial Account Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Disinterment-Forms" class=""  target="">Disinterment Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Guardianship-Forms" class=""  target="">Guardianships Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Large-Estate-Forms" class=""  target="">Large Estate Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Marriage-Forms" class=""  target="">Marriage Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Minors-Settlement-Forms" class=""  target="">Minor's Settlement Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Miscellaneous-Forms" class=""  target="">Miscellaneous Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Name-Change-Forms" class=""  target="">Name Change Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Involuntary-Civil-Commitment-Forms" class=""  target="">Involuntary Civil Commitment Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Small-Estate-Forms" class=""  target="">Small Estate Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Successor-Custodian-Forms" class=""  target="">Successor Custodian Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Trust-Forms" class=""  target="">Trust Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Unclaimed-Funds-Forms" class=""  target="">Unclaimed Funds Forms</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Forms/Wrongful-Death-Trust-Declaration-Forms" class=""  target="">Wrongful Death Trust Declaration Forms</a></li></ul></li>
+          
+            <li class="nav-section-quarters-2   nav-item-seq-4">
+<a href="https://probate.franklincountyohio.gov/Local-Rules-Administrative-Orders" class="nav-level-1 "  target="">Local Rules & Administrative Orders</a>
+</li>
+          
+            <li class="nav-section-quarters-3   nav-item-seq-5">
+<a href="https://probate.franklincountyohio.gov/Record-Search" class="nav-level-1 nav-has-children"  target="">Record Search</a>
+<button aria-label="Expand" aria-controls="sc-menu-second-level-nav-item-seq-5" aria-haspopup="true" class="mobnav-subarrow" ><i aria-hidden="true"></i></button>
+<ul id="sc-menu-second-level-nav-item-seq-5" class="second-level-container ch-2">
+
+          
+            <li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Record-Search/General-Case-Search" class=""  target="">General Case Search</a></li><li class="second-level-item  "><a href="https://probate.franklincountyohio.gov/Record-Search/Marriage-License-Search" class=""  target="">Marriage License Search</a></li></ul></li>
+          
+            </ul>
+            </div>
+        </div>
+    </div>
+</div>
+			
+			<div class="header-search-control-container" id="header-search">
+				<div class="search-inner-container">
+					<div class="sc-search-panel">
+	<label for="ctl08_txtSearch" id="ctl08_lblSearch" class="sc-search-label">Search</label><input name="ctl08$txtSearch" type="text" id="ctl08_txtSearch" class="sc-search-text" placeholder="What are you looking for?" /><input type="submit" name="ctl08$btnSearch" value="Search" id="ctl08_btnSearch" class="sc-search-button" />
+</div>
+					<div role="status" id="predictiveResults"></div>
+				</div>
+			</div>
+    </div>
+</div>
+
+            
+            </header>
+            <div class="content-outer-container">
+                <div id="main" role="main" class="main-outer-container clearfix">
+                        
+                        <div class="content-main-container">
+                            <div class="grid">
+					            <div class="col-xs-12">
+						            <nav id="breadcrumbs-container" aria-label="You Are Here :">
+							            <span role="list">
+<span role="listitem">
+	<a href="https://probate.franklincountyohio.gov/Home"  lang="en-US">Home</a>
+	<span class="nav-separator" aria-hidden="true" role="presentation">/</span>
+</span>
+          <span role="listitem"><a href="https://probate.franklincountyohio.gov/About" >About</a><span class='nav-separator' aria-hidden="true" role="presentation">/</span></span><span role="listitem">
+	<a href="https://probate.franklincountyohio.gov/About/Court-Information" >
+		Court Information
+	</a>
+	<span class='nav-separator' aria-hidden="true" role="presentation">/</span>
+</span>
+<span class="current-page" role="listitem" aria-current="page" >Court Pamphlets</span>
+          </span>
+						            </nav>
+					            </div>
+                      
+					            <div class="col-xs-12">
+						            <div class="main-inner-container">
+							            <div id="main-content" class="main-container clearfix">
+							              
+                            <!-- OC Layout Element Conent Template -->
+							              <!--normalTemplateStart--><div class="grid">
+    <div class="col-xs-12">
+        <h1 class='oc-page-title '>Court Pamphlets</h1>
+        
+        <table id="birth-records-form" class="sc-responsive-table" style="width: 100%;">
+<thead>
+<tr>
+<th id="birth-records-form_heading_1" style="width: 70%;">Pamphlet Name and Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td headers="birth-records-form_heading_1"><a href="/files/assets/probatecourt/v/2/documents/pamphlets/adoptions.pdf" target="_self" title="Adoptions.pdf" class="document ext-pdf"><i aria-hidden="true"></i>Adoptions<span class="file-info">(PDF,&nbsp;4MB)</span></a></td>
+</tr>
+<tr>
+<td headers="birth-records-form_heading_1"><a href="/files/assets/probatecourt/v/2/documents/pamphlets/estate-administration.pdf" target="_self" title="Estate-Administration.pdf" class="document ext-pdf"><i aria-hidden="true"></i>Estate Administration<span class="file-info">(PDF,&nbsp;3MB)</span></a></td>
+</tr>
+<tr>
+<td headers="birth-records-form_heading_1"><a href="/files/assets/probatecourt/v/2/documents/pamphlets/good-deeds_1.pdf" target="_self" title="Good-Deeds_1.pdf" class="document ext-pdf"><i aria-hidden="true"></i>Good Deeds Program<span class="file-info">(PDF,&nbsp;1MB)</span></a></td>
+</tr>
+<tr>
+<td headers="birth-records-form_heading_1"><a href="/files/assets/probatecourt/v/2/documents/pamphlets/guardianships.pdf" target="_self" title="Guardianships.pdf" class="document ext-pdf"><i aria-hidden="true"></i>Guardianships<span class="file-info">(PDF,&nbsp;3MB)</span></a></td>
+</tr>
+<tr>
+<td headers="birth-records-form_heading_1"><a href="/files/assets/probatecourt/v/2/documents/pamphlets/marriage.pdf" target="_self" title="Marriage.pdf" class="document ext-pdf"><i aria-hidden="true"></i>Marriage<span class="file-info">(PDF,&nbsp;3MB)</span></a></td>
+</tr>
+<tr>
+<td headers="birth-records-form_heading_1"><a href="/files/assets/probatecourt/v/2/documents/pamphlets/name-changes.pdf" target="_self" title="Name-Changes.pdf" class="document ext-pdf"><i aria-hidden="true"></i>Name Changes<span class="file-info">(PDF,&nbsp;3MB)</span></a></td>
+</tr>
+<tr>
+<td headers="birth-records-form_heading_1"><a href="/files/assets/probatecourt/v/2/documents/pamphlets/bmv-rack-card_1.pdf" target="_self" title="BMV-Rack-Card_1.pdf" class="document ext-pdf"><i aria-hidden="true"></i>Ohio's Compliant DL-ID Driver License &amp; the Probate Court<span class="file-info">(PDF,&nbsp;808KB)</span></a></td>
+</tr>
+<tr>
+<td headers="birth-records-form_heading_1"><a href="/files/assets/probatecourt/v/2/documents/pamphlets/small-estates.pdf" target="_self" title="Small-Estates.pdf" class="document ext-pdf"><i aria-hidden="true"></i>Small Estates<span class="file-info">(PDF,&nbsp;2MB)</span></a>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+
+
+      
+        
+            
+        
+    </div>
+    
+    
+</div><!--normalTemplateEnd-->
+                            
+                            
+                            
+							            </div>
+						            </div>
+					            </div>
+                        
+                            </div>
+                        </div>
+                        <div class="back-to-top-container text-center">
+                            <a href="#body-top" id="back-to-top"><i aria-hidden="true"></i><span class="js-visuallyhidden">Back to top</span></a>
+                        </div>
+                </div>
+            </div><!--groupTemplateEnd-->
+            <footer>
+                
+                    <div class="footer-outer-container footer-first-row">
+                        <div class="footer-container clearfix">
+                            <div class="grid grid-pad">
+                                <div class="col-xs-12 col-s-6 col-m-4 col-lg-4 visuallyhidden" >
+	
+	<h2>Site Footer</h2>
+
+
+	
+	
+</div><div class="col-xs-12 col-s-12 col-m-12 col-lg-12 visuallyhidden" >
+	
+	<h2>Site Footer</h2>
+
+
+	
+	
+</div><div class="col-xs-12 col-s-12 col-m-6 col-lg-3 contact-widget" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">Contact Us</h3>
+			
+	<p>373 S. High Street<br />
+22nd Floor<br />
+Columbus, Ohio 43215</p>
+<p class="footer-map-link"><a href="https://maps.app.goo.gl/K8HctW7t3hjXU5mb8" target="_blank">View on Map</a></p>
+<p>Phone: <a href="tel:6145253894">(614) 525-3894</a><br />
+Email: <a href="mailto:probate@franklincountyohio.gov">probate@franklincountyohio.gov</a></p>
+
+
+	
+	
+</div><div class="col-xs-12 col-s-12 col-m-6 col-lg-3 social-media-widget" >
+	
+			<h2 class="visuallyhidden">Site Footer</h2>
+			<h3 class="footer-title">Share &amp; Connect</h3>
+			
+	
+	<ul class="footer-links with-icons social-media-links">  <li class="footer-link-">
+	<a href="https://probate.franklincountyohio.gov/About/Employment-Opportunities" target="_self"  >
+<i aria-hidden="true"></i>Employment Opportunities
+</a>
+</li>
+           </ul>
+	
+</div>
+                            </div>
+                        </div>
+                    </div>
+                
+                <div class="footer-outer-container footer-second-row">
+                    <div class="footer-container clearfix">
+                        <div class="grid grid-pad footer-secondary-links">
+                            <div class="col-xs-12 col-m-7">
+                                
+                                    <div><a href="https://probate.franklincountyohio.gov/About/Discalimer-and-Privacy" target="_self"  >Disclaimer & Privacy Statement</a>&nbsp;| <a href="https://probate.franklincountyohio.gov/Sitemap" target="_self"  >Sitemap</a>&nbsp;| <a href="https://www.franklincountyohio.gov/Admin-Area/Site-Management/Site-Footer/Sub-Footer-Links/Accessibility-Statement/Franklin-County-Accessibility-Statement" target="_blank"  >Accessibility Statement</a></div>
+                                
+                            </div>
+                            <div class="col-xs-12 col-m-5 powered-by">
+                                <div class="right">
+                                    &copy; 2026 Franklin County Court of Common Pleas, Probate Division, Ohio&nbsp;|&nbsp;<span class="powered-by">Powered by <a href="https://granicus.com/solution/govaccess/opencities/" target="_blank">Granicus</a></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="/files/oc-resources/e521d8c4-2ade-4311-808c-94cdb3bcc80b/JsTextSnippets.js?ocsvclang=en-US" type="text/javascript"></script><script></script>
+    
+    
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-230JR668GT"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'G-230JR668GT');
+</script>
+    
+    
+
+<script type="text/javascript">
+//<![CDATA[
+window.__TsmHiddenField = $get('ctl04_seamless_script_manager_TSM');//]]>
+</script>
+</form>
+</body>
+</html>
